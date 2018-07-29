@@ -1,1 +1,2 @@
-Welcome to the apps.solutioncloner wiki!
+
+- [Screenshots](https://github.com/grappachu/apps.solutioncloner/wiki/Screenshots)
